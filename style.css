@@ -2,7 +2,7 @@
 Theme Name: classic 3column
 Author: classic 3column
 Description: 投稿・カテゴリー・左右サイドバーに対応した汎用3カラムテーマ。PCナビの開閉状態保存とスマートフォンのスライドメニューに対応。
-Version: 1.0.10
+Version: 1.0.11
 Requires at least: 6.4
 Requires PHP: 7.4
 License: GNU General Public License v2 or later
@@ -78,3 +78,16 @@ Tags: blog, three-columns, custom-menu, custom-logo, featured-images
 .pagination .nav-links{display:flex;justify-content:flex-start;gap:8px;flex-wrap:wrap}
 .pagination .page-numbers{display:flex;align-items:center;justify-content:center;min-width:32px;min-height:32px;padding:4px 10px;margin:0;border:1px solid var(--line);border-radius:0;font-size:13px;line-height:1.8;font-weight:400}
 .pagination a.page-numbers:hover{text-decoration:none}
+
+/* Compact left widgets, as used on Petit Planet. */
+
+.left-nav{padding:14px 10px}
+.left-nav .panel{border:0;border-radius:0;box-shadow:none;background:none;margin:0 0 14px;overflow:visible}
+.left-nav .widget h2{background:none;border:0;padding:0;margin:0 0 4px;font-size:16px;line-height:1.5}
+.left-nav .widget> :not(.widget-title):not(h2):not(.panel-body){margin:0}
+.left-nav .widget ul,.left-nav .widget ol{padding:0;margin:0;list-style:none}
+.left-nav .widget li a{padding:4px 0}
+.left-nav .widget .site-search{gap:4px}
+.left-nav .widget .site-search input{padding:5px 7px}
+.left-nav .widget .site-search button{padding:5px 8px}
+@media(max-width:900px){.js .left-nav,.js .left-nav.is-open{padding:14px 12px 20px}.left-nav .nav-close{margin-bottom:12px}.left-nav .widget li a{min-height:36px;display:flex;align-items:center}.left-nav .widget .site-search input,.left-nav .widget .site-search button{min-height:36px}}
