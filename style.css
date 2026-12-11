@@ -2,7 +2,7 @@
 Theme Name: classic 3column
 Author: classic 3column
 Description: 投稿・カテゴリー・左右サイドバーに対応した汎用3カラムテーマ。PCナビの開閉状態保存とスマートフォンのスライドメニューに対応。
-Version: 1.0.11
+Version: 1.0.12
 Requires at least: 6.4
 Requires PHP: 7.4
 License: GNU General Public License v2 or later
@@ -91,3 +91,10 @@ Tags: blog, three-columns, custom-menu, custom-logo, featured-images
 .left-nav .widget .site-search input{padding:5px 7px}
 .left-nav .widget .site-search button{padding:5px 8px}
 @media(max-width:900px){.js .left-nav,.js .left-nav.is-open{padding:14px 12px 20px}.left-nav .nav-close{margin-bottom:12px}.left-nav .widget li a{min-height:36px;display:flex;align-items:center}.left-nav .widget .site-search input,.left-nav .widget .site-search button{min-height:36px}}
+
+/* Align nested block widget headings with the right sidebar panel. */
+.right-sidebar .panel.widget_block > .wp-block-group{margin:0}
+.right-sidebar .widget_block .wp-block-group__inner-container > .wp-block-heading{margin:0;font-size:20px}
+.right-sidebar .widget_block .wp-block-group__inner-container > ul{margin:12px;padding-left:20px}
+@media(max-width:1180px){.right-sidebar .widget_block .wp-block-group__inner-container > .wp-block-heading{font-size:17px}}
+
