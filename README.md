@@ -17,25 +17,25 @@ MHOで確認したCSSをテーマ本体へ統合しています。
 
 既存WordPressの公開デモでPC1280px・スマホ390px、メニュー開閉、検索、title・Googleタグの単一出力を確認済みです。Safari・スマホ実機・新規インストール・GA4イベント受信は未検証です。
 
-## スクリーンショット（旧版1.0.10）
+## スクリーンショット（1.0.12）
 
-バージョン1.0.10の[公開デモ](https://kwdig.com/classic-3colum/demo/)を2026年11月26日に撮影しました。スマホ表示はブラウザーの画面幅を390pxに設定した表示例です。
+バージョン1.0.12の[公開デモ](https://kwdig.com/classic-3colum/demo/)を2026年12月11日に撮影しました。スマホ表示はブラウザーの画面幅を390pxに設定した表示例です。
 
 ### PC表示（幅1440px）
 
 左ナビ・本文・右サイドバーの3カラムで表示します。
 
-![PCの3カラム表示](docs/images/desktop.png)
+![PCの3カラム表示](docs/images/1.0.12/desktop.jpg)
 
 ### スマホ表示（幅390px）
 
 本文を中心に表示し、左ナビはメニューボタンから開閉できます。
 
-<img src="docs/images/mobile.png" alt="スマホの通常表示" width="390">
+<img src="docs/images/1.0.12/mobile.jpg" alt="スマホの通常表示" width="390">
 
 ### スマホのメニュー
 
-<img src="docs/images/mobile-menu.png" alt="スマホで左ナビを開いた表示" width="390">
+<img src="docs/images/1.0.12/mobile-menu.jpg" alt="スマホで左ナビを開いた表示" width="390">
 
 ## 特徴
 
